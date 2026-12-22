@@ -1,11 +1,11 @@
 # DC Power Supply 15V-Variable
 This is a AC to DC power Supply. It outputs a vaiable voltage roughly ranges from 1.25V-15V. In this Repository i have shared all the details important and enough for building a power supply prototype.
 # Transformer
-### Step-Down Transformer 12V
+### Step-Down Transformer (12V standard)
 The step-down transformer is the first stage of the power supply, responsible for stepping down the high-voltage **220V AC** mains input to a safer, lower-voltage **15V AC** output while providing electrical isolation. Because the primary winding has significantly more turns of thinner copper wire than the secondary winding, it reduces the voltage proportionally before passing it to the bridge rectifier stage.
 
 **How to Check Primary and Secondary Coils Using a DMM**
-- **Set the DMM:** Turn the multimeter dial to the **Resistance ($\Omega$)** or **Continuity** mode.
+- **Set the DMM:** Turn the multimeter dial to the **Resistance ($\Omega$)** 
 - **Identify the Primary Coil (220V input Side):** Measure the resistance across the two input leads. Because the primary coil uses many turns of thin wire, it will show a **higher resistance** reading (typically several hundred ohms, e.g., $200\Omega - 1000\Omega$).
 - **Identify the Secondary Coil (15V output Side):** Measure the resistance across the output leads. Because the secondary coil uses fewer turns of thicker wire, it will show a **very low resistance** reading as compare to that of the primary coil
 
