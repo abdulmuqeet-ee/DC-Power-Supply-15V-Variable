@@ -2,7 +2,7 @@
 This is a AC to DC power Supply. It outputs a vaiable voltage roughly ranges from 1.25V-15V. In this Repository i have shared all the details important and enough for building a power supply prototype.
 # Transformer
 ### Step-Down Transformer (12V standard)
-The step-down transformer is the first stage of the power supply, responsible for stepping down the high-voltage **220V AC** mains input to a safer, lower-voltage **15V AC** output while providing electrical isolation. Because the primary winding has significantly more turns of thinner copper wire than the secondary winding, it reduces the voltage proportionally before passing it to the bridge rectifier stage.
+The step-down transformer is the first stage of the power supply, responsible for stepping down the high-voltage **220V AC** mains input to a safer, lower-voltage **15V AC**. Because the primary winding has significantly more turns of thinner copper wire than the secondary winding, it reduces the voltage proportionally.
 
 And a **12V Transformer** is enough to give the output of approximatey 15V.
 
@@ -17,9 +17,9 @@ And a **12V Transformer** is enough to give the output of approximatey 15V.
 
 ###Full-Wave Bridge Rectifier
 - **Diode:** A two-terminal semiconductor component that allows current to flow easily in one direction (forward bias) while blocking it in the opposite direction (reverse bias).
-- **Bridge Rectifier (D1–D4):** An arrangement of four diodes used to convert the alternating current (AC) from the transformer into pulsating direct current (DC). 
+- **Bridge Rectifier (D1–D4):** A specific Diomand shape arrangement of four diodes used to convert the alternating current (AC) from the transformer into pulsating direct current (DC). 
 - **Function:** During both the positive and negative half-cycles of the AC input, two diodes conduct at a time to steer current through the load in the exact same direction, ensuring a continuous unidirectional output.
-**impact of Rectifier on AC wave**<img width="1344" height="756" alt="pgrph 3" src="https://github.com/user-attachments/assets/5f0f875f-3ab0-4eb2-9518-20c47a47f59d" />
+**Impact of Rectifier on AC wave**<img width="1344" height="756" alt="pgrph 3" src="https://github.com/user-attachments/assets/5f0f875f-3ab0-4eb2-9518-20c47a47f59d" />
 
 
 
