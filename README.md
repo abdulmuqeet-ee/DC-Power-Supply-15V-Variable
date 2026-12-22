@@ -10,4 +10,6 @@ And a **12V Transformer** is enough to give the output of approximatey 15V.
 - **Set the DMM:** Turn the multimeter dial to the **Resistance ($\Omega$)** 
 - **Identify the Primary Coil (220V input Side):** Measure the resistance across the two input leads. Because the primary coil uses many turns of thin wire, it will show a **higher resistance** reading , note it down.
 - **Identify the Secondary Coil (15V output Side):** Measure the resistance across the output leads. Because the secondary coil uses fewer turns of thicker wire, it will show a **very low resistance** reading as compare to that of the primary coil resistance value.
+# The Impact of Transformer on 220V AC
+![Step Down Voltage](graph 1.png)
 
