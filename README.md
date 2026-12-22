@@ -13,6 +13,13 @@ And a **12V Transformer** is enough to give the output of approximatey 15V.
 # The Impact of Transformer on 220V AC
 <img width="672" height="378" alt="graph 1" src="https://github.com/user-attachments/assets/3af853a8-614c-420f-8145-f95d913b9713" />
 
-**The wave 15V as output by Transformer.**<img width="1344" height="756" alt="grap 2" src="https://github.com/user-attachments/assets/59e973c2-34e7-4fa5-b83a-486f8a50136c" />
+**The wave 15V as output by Transformer.**<img width="672" height="378" alt="grap 2" src="https://github.com/user-attachments/assets/59e973c2-34e7-4fa5-b83a-486f8a50136c" />
+
+###Full-Wave Bridge Rectifier
+- **Diode:** A two-terminal semiconductor component that allows current to flow easily in one direction (forward bias) while blocking it in the opposite direction (reverse bias).
+- **Bridge Rectifier (D1–D4):** An arrangement of four diodes used to convert the alternating current (AC) from the transformer into pulsating direct current (DC). 
+- **Function:** During both the positive and negative half-cycles of the AC input, two diodes conduct at a time to steer current through the load in the exact same direction, ensuring a continuous unidirectional output.
+**impact of Rectifier on AC wave**<img width="1344" height="756" alt="pgrph 3" src="https://github.com/user-attachments/assets/5f0f875f-3ab0-4eb2-9518-20c47a47f59d" />
+
 
 
