@@ -3,6 +3,7 @@ This is a AC to DC power Supply. It outputs a vaiable voltage roughly ranges fro
 # Transformer
 ### Step-Down Transformer (12V standard)
 The step-down transformer is the first stage of the power supply, responsible for stepping down the high-voltage **220V AC** mains input to a safer, lower-voltage **15V AC** output while providing electrical isolation. Because the primary winding has significantly more turns of thinner copper wire than the secondary winding, it reduces the voltage proportionally before passing it to the bridge rectifier stage.
+
 And a **12V Transformer** is enough to give the output of approximatey 15V.
 
 **How to Check Primary and Secondary Coils Using a DMM**
