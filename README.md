@@ -11,6 +11,7 @@ And a **12V Transformer** is enough to give the output of approximatey 15V.
 - **Identify the Primary Coil (220V input Side):** Measure the resistance across the two input leads. Because the primary coil uses many turns of thin wire, it will show a **higher resistance** reading , note it down.
 - **Identify the Secondary Coil (15V output Side):** Measure the resistance across the output leads. Because the secondary coil uses fewer turns of thicker wire, it will show a **very low resistance** reading as compare to that of the primary coil resistance value.
 # The Impact of Transformer on 220V AC
-<img width="1344" height="756" alt="graph 1" src="https://github.com/user-attachments/assets/3af853a8-614c-420f-8145-f95d913b9713" />
+<img width="672" height="378" alt="graph 1" src="https://github.com/user-attachments/assets/3af853a8-614c-420f-8145-f95d913b9713" />
+**The output wave 15V by Transformer.**<img width="1344" height="756" alt="grap 2" src="https://github.com/user-attachments/assets/59e973c2-34e7-4fa5-b83a-486f8a50136c" />
 
 
