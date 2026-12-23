@@ -1,5 +1,5 @@
 # DC Power Supply 15V-Variable
-This is a AC to DC power Supply. It outputs a vaiable voltage roughly ranges from 1.25V-15V. In this Repository i have shared all the details important and enough for building a power supply prototype.
+This is a AC to DC power Supply. It outputs a vaiable voltage roughly ranges from 1.25V to ~15V. In this Repository i have shared all the details important and enough for building a power supply prototype.
 # Transformer
 ### Step-Down Transformer (12V standard)
 The step-down transformer is the first stage of the power supply, responsible for stepping down the high-voltage **220V AC** mains input to a safer, lower-voltage **15V AC**. Because the primary winding has significantly more turns of thinner copper wire than the secondary winding, it reduces the voltage proportionally.
