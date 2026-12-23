@@ -25,7 +25,7 @@ And a **12V Transformer** is enough to give the output of approximatey 15V.
 - **Why in Parallel:** Connecting the capacitor in parallel across the rectifier output allows it to absorb voltage spikes and supply stored energy directly to the load without blocking the main DC current path.
 - **Function (Ripple Reduction):** The bridge rectifier outputs pulsating DC that drops to zero volts between peaks. The capacitor charges up to the peak voltage (~15V DC) during the rising wave and slowly discharges when the wave drops, filling in the gaps to produce a smooth, steady DC voltage.
 **Positive lead of the capacitor must connect to the positive rectifier rail, and the negative lead (marked with a stripe) must connect to the ground rail.**
-<img width="1344" height="756" alt="graph 4" src="https://github.com/user-attachments/assets/16c48ab6-7a5f-46c4-bfd6-448657c4c2fd" />
+<img width="672" height="378" alt="graph 4" src="https://github.com/user-attachments/assets/16c48ab6-7a5f-46c4-bfd6-448657c4c2fd" />
 
 
 
