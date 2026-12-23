@@ -34,7 +34,7 @@ And a **12V Transformer** is enough to give the output of approximatey 15V.
 LM317 allows you to smoothly adjust the output voltage across a wide range (1.25V to ~15V) using just two external resistors while protecting the circuit against overcurrent and overheating.
 
 ### Operation of the Potentiometer
- A potentiometer is a three-terminal variable resistor with a sliding contact (wiper) that moves across a resistive track.
+ A potentiometer is a three-terminal variable resistor with a sliding contact that moves across a resistive track.
 Wired as a variable resistor (rheostat) between the `ADJ` pin and ground, turning the knob changes its resistance ($R_2$).
 
 ### Why the Minimum Output Voltage Starts at 1.25V (Not 0V)
