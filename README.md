@@ -15,13 +15,13 @@ And a **12V Transformer** is enough to give the output of approximatey 15V.
 
 **The wave 15V as output by Transformer.**<img width="672" height="378" alt="grap 2" src="https://github.com/user-attachments/assets/59e973c2-34e7-4fa5-b83a-486f8a50136c" />
 
-###Full-Wave Bridge Rectifier
+#Full-Wave Bridge Rectifier
 - **Diode:** A two-terminal semiconductor component that allows current to flow easily in one direction (forward bias) while blocking it in the opposite direction (reverse bias).
 - **Bridge Rectifier (D1–D4):** A specific Diomand shape arrangement of four diodes used to convert the alternating current (AC) from the transformer into pulsating direct current (DC). 
 - **Function:** During both the positive and negative half-cycles of the AC input, two diodes conduct at a time to steer current through the load in the exact same direction, ensuring a continuous unidirectional output.
 **Impact of Rectifier on AC wave**<img width="672" height="378" alt="pgrph 3" src="https://github.com/user-attachments/assets/5f0f875f-3ab0-4eb2-9518-20c47a47f59d" />
   
-### Filter Capacitor (Smoothing Stage)
+# Filter Capacitor (Smoothing Stage)
 - **Why in Parallel:** Connecting the capacitor in parallel across the rectifier output allows it to absorb voltage spikes and supply stored energy directly to the load without blocking the main DC current path.
 - **Function (Ripple Reduction):** The bridge rectifier outputs pulsating DC that drops to zero volts between peaks. The capacitor charges up to the peak voltage (~15V DC) during the rising wave and slowly discharges when the wave drops, filling in the gaps to produce a smooth, steady DC voltage.
 **Positive lead of the capacitor must connect to the positive rectifier rail, and the negative lead (marked with a stripe) must connect to the ground rail.**
