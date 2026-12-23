@@ -21,7 +21,7 @@ And a **12V Transformer** is enough to give the output of approximatey 15V.
 - **Bridge Rectifier (D1–D4):** A specific Diomand shape arrangement of four diodes used to convert the alternating current (AC) from the transformer into pulsating direct current (DC). 
 - **Function:** During both the positive and negative half-cycles of the AC input, two diodes conduct at a time to steer current through the load in the exact same direction, ensuring a continuous unidirectional output.
 
-**Impact of Rectifier on AC wave**
+**Impact of Rectifier on AC wave.**
 <img width="672" height="378" alt="pgrph 3" src="https://github.com/user-attachments/assets/5f0f875f-3ab0-4eb2-9518-20c47a47f59d" />
   
 # Filter Capacitor (Smoothing Stage)
