@@ -27,6 +27,18 @@ And a **12V Transformer** is enough to give the output of approximatey 15V.
 **Positive lead of the capacitor must connect to the positive rectifier rail, and the negative lead (marked with a stripe) must connect to the ground rail.**
 <img width="672" height="378" alt="graph 4" src="https://github.com/user-attachments/assets/16c48ab6-7a5f-46c4-bfd6-448657c4c2fd" />
 
+# Converting constant 15V DC output to Variable
+
+### LM317 Adjustable Voltage Regulator
+LM317 allows you to smoothly adjust the output voltage across a wide range (1.25V to ~15V) using just two external resistors while protecting the circuit against overcurrent and overheating.
+
+### Operation of the Potentiometer
+ A potentiometer is a three-terminal variable resistor with a sliding contact (wiper) that moves across a resistive track.
+Wired as a variable resistor (rheostat) between the `ADJ` pin and ground, turning the knob changes its resistance ($R_2$).
+
+### Why the Minimum Output Voltage Starts at 1.25V (Not 0V)
+ The LM317 relies on an internal **1.25V bandgap reference** between the `Vout` and `ADJ` pins to regulate the output.
+ Even when the potentiometer is turned completely down to **$0\Omega$** (connecting the `ADJ` pin directly to ground), the regulator still maintains its built-in **1.25V** difference above ground, making 1.25V the lowest possible output voltage without a negative voltage rail.
 
 
 
